@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Crown & Hearth
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -198,8 +198,8 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://randomvsstuff.github.io/crown-and-hearth/
+        Fluxer Community: https://fluxer.gg/DpwwCyZE
     layout:
       position: footer
       priority: 50

@@ -1,0 +1,4 @@
+extends: default # quartz.config.default.yaml
+configuration:
+  pageTitle: "Crown & Hearth"
+  baseUrl: https://randomvsstuff.github.io/crown-and-hearth/
