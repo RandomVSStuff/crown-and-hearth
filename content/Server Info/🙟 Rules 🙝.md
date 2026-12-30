@@ -1,3 +1,4 @@
+
 > Ignorance of the rules does not let you get away from them
 # On Bans
 
@@ -69,25 +70,15 @@ If there any problems with staff members, then you may privately e-mail or DM an
 3) Never ignore or avoid RP oppurtunities (FailRP)
 	1) Players must do their best to never ignore. disregard, or intentionally avoid RP of others. Always engage with the RP that is taking place around you. 
 	2) If you wish to be a hermit for a time, you may seclude yourself, but cannot avoid when others wish to engage with you.
-4) Respect Value of Life (FearRP)
-	1) Value your life at all times, and understand that taking others lives is also serious.
-5) No Metagaming
+4) No Metagaming
 	1) Metagaming and the use of meta information will not be tolerated. Metagaming is the use of knowledge that the player is aware of but that the character has not yet learned. You cannot know or act on any information that your character hasn’t directly learned through roleplay.
 	2) We try our best to limit known knowledge in game, but for the stuff we cannot hide, we request that you take that as OOC. This includes things like "who locked doors" or "who owns this claim" or other related items.
-	3) This further applies to associated servers. Sharing screenshots and/or information with a lack of in-game communication is forbidden.
+	3) This further applies to associated servers. Sharing screenshots and/or information with a lack of in-game communication is frowned upon.
 	4) This does not apply to the "Character Announcements" channel in the server.
-6) No Powergaming
-	1) Powergaming in all forms is prohibited. Powergaming is the act of using a game mechanic, external information, or a roleplay concept to favor a specific character or story and give them an unfair or unrealistic advantage using game mechanics. 
-	2) This does not apply to things like border or war ambitions. Just be careful not to become a nuisance to the community
-7) Honor Character Life's
+5) Honor Character Life's
 	1) When your character dies an environmental death, pretend they blacked out, became ill, etc. You character does not remember what happened
 	2) When your character has a "final death", all information retained by that character is reasonably lost. This does not mean you no longer know anything, but things like relations, conversations, or more intimate events are lost.
-8) Content Restriction
-	1) All RP must abide by the General Conduct of the server
-9) Avoid RP Blurring
-	1) There must be a clear separation between IC and OOC behavior and knowledge. If your personal feelings begin to bleed into the roleplay, it is advised that you take a break from the server. If you continue to act based on OOC feelings, beliefs, disagreements or other information in character, especially in a toxic manner, we will be forced to remove you from the server.
-	2) Remember, your character is not you and anything that happens to your character is not a direct attack on your outside reality.
-10)  Lore & Continuity
+6)  Lore & Continuity
 	1) Players are required to follow any lore and continuity outlined for the server, despite character storyline, history or desire.
 	2) You may venture into ideas such as gods, religions, etc. knowing that they will not be mechanical and must be treated as if "Scientific Knowledge/Philosophy" is the only applicable one. You may still RP with "Poetic Knowledge/Philosophy", but it know it does not effect the gameplay of the server.
 	3) Your character may "hallucinate" but it is not a canon thing that happened

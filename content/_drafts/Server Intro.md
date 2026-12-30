@@ -1,4 +1,4 @@
-# Welcome to Crown & Hearth
+# 🙟 Welcome to Crown & Hearth 🙝
 
 *"We have no idea what year it is, we have no idea where we are, but we have the stories of our grandparents and theirs."*
 
