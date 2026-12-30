@@ -1,5 +1,3 @@
-****In order to help us keep the server safe and ensure your safety, we encourage you to download a clipping software which allows you to record in-game interactions so they may be submitted in a report.****
-
 > Ignorance of the rules does not let you get away from them
 # On Bans
 
